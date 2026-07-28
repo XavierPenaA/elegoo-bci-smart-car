@@ -1,0 +1,58 @@
+{
+  "created_at": "2026-04-27T18:02:50.990734+00:00",
+  "board_name": "cyton",
+  "sampling_rate": 250,
+  "window_seconds": 0.45,
+  "front_left_channel": 1,
+  "front_right_channel": 2,
+  "thresholds": {
+    "blink": 439.11060767567636,
+    "jaw_clench": 429.78934316852803,
+    "left_wink": 3e-07,
+    "right_wink": 4892.4814331002335
+  },
+  "rest_peaks": {
+    "blink": 414.25529026007206,
+    "jaw_clench": 405.46164449861135,
+    "left_wink": 0.0,
+    "right_wink": 4615.5485217926735
+  },
+  "rest_profile": {
+    "blink": 238.88316630960807,
+    "jaw_clench": 377.19695279467885,
+    "left_wink": 0.0,
+    "right_wink": 4219.340837362535
+  },
+  "gesture_peaks": {
+    "blink": 263.1830806442277,
+    "jaw_clench": 403.2722664102523,
+    "left_wink": 0.0,
+    "right_wink": 4281.928791095292
+  },
+  "class_profiles": {
+    "blink": {
+      "blink": 261.37725140661195,
+      "jaw_clench": 384.31307105624114,
+      "left_wink": 0.0,
+      "right_wink": 4180.247705325064
+    },
+    "jaw_clench": {
+      "blink": 278.9575731240792,
+      "jaw_clench": 402.3997331743133,
+      "left_wink": 0.0,
+      "right_wink": 4146.561930254287
+    },
+    "left_wink": {
+      "blink": 3096.7889818168555,
+      "jaw_clench": 806.7622964257027,
+      "left_wink": 0.0,
+      "right_wink": 3012.05441780203
+    },
+    "right_wink": {
+      "blink": 272.5396891924953,
+      "jaw_clench": 373.6681410703853,
+      "left_wink": 0.0,
+      "right_wink": 4258.366841788691
+    }
+  }
+}
